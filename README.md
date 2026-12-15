@@ -1,5 +1,5 @@
 # Computer Scientist
-
+![Architecture diagram](assets/img/Encryption.png)
 ### Education
 University of St. Thomas
 
