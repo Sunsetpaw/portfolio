@@ -8,9 +8,11 @@ My name is Anna Mary Southern and I am a student at the University of St. Thomas
 
 ### Skills
 - Adaptability
-- problem solving
-- hardworking
-- attention to detail
+- Problem Solving
+- Hardworking
+- Attention to Detail
+- Flexibility
+- Organization
 
 ### Experiences
 
