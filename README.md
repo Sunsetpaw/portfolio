@@ -13,17 +13,17 @@ My name is Anna Mary Southern and I am a student at the University of St. Thomas
 - attention to detail
 
 ### Experiences
+
+## 1. Solving recurrence relations and designing & analyzing algorithms using divide and conquer.
 <img src="assets/img/Recursion.png" alt="Recursion" width="300" />
-1. Solving recurrence relations and designing & analyzing algorithms using divide and conquer.
-   
-Key words: Recurrence, Divide and Conquer, Recursion Tree, Teamwork. 
+# Key words: Recurrence, Divide and Conquer, Recursion Tree, Teamwork. 
 
 This assignment required us to take the given equation and solve the recurrence and give the runtime Theta bound using a form of divide and conquer, it also required the use of the recursion tree method. This assignment required us to apply the technical skills we had been learning in class to solve the problem. It also required teamwork to work with our partner for the homework.
 
 <img src="assets/img/Encryption.png" alt="Encryption" width="300" />
-3. Using brute force to solve a low level encryption.
+## 3. Using brute force to solve a low level encryption.
 
-Key words: Code, Confidence, Patience, Encryption, Brute Force.
+# Key words: Code, Confidence, Patience, Encryption, Brute Force.
 
 I am really proud of my ability to write functioning code. But one time, I couldn’t get my code to successfully run, I even went to my professor for help since I couldn’t figure out where it was wrong. What I found while getting help was that even the professor thought it looked right. It was only when he ran it on his own device and it succeeded that we realized, it was a problem of my computer being slow, not the code being wrong. From this I learned that I needed to have more patience when testing my work. So now I have more confidence in my writing and take the time to wait longer before assuming something is wrong.
 
