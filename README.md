@@ -17,9 +17,9 @@ My name is Anna Mary Southern and I am a student at the University of St. Thomas
 #### 1. Solving recurrence relations and designing & analyzing algorithms using divide and conquer.
 <img src="assets/img/Recursion.png" alt="Recursion" width="300" />
 
-**Key words:** Recurrence, Divide and Conquer, Recursion Tree, Teamwork. 
+**Key words:** Recurrence, Divide and Conquer, Recursion Tree. 
 
-This assignment required us to take the given equation and solve the recurrence and give the runtime Theta bound using a form of divide and conquer, it also required the use of the recursion tree method. This assignment required us to apply the technical skills we had been learning in class to solve the problem. It also required teamwork to work with our partner for the homework.
+This assignment required us to take the given equation and solve the recurrence and give the runtime Theta bound using a form of divide and conquer, it also required the use of the recursion tree method. This assignment required us to apply the technical skills we had been learning in class to solve the problem.
 
 #### 2. Using brute force to solve a low level encryption.
 <img src="assets/img/Encryption.png" alt="Encryption" width="300" />
